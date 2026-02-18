@@ -1,0 +1,15 @@
+{
+    "name": "shower-cleaner",
+    "version": "1.0.0",
+    "description": "Duşakabin parlatan uygulama - Netlify Functions",
+    "main": "netlify/functions/removeReflection.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "dependencies": {
+        "openai": "^4.28.0"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC"
+}
